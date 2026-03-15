@@ -1,0 +1,5 @@
+{
+  "name": "Log Console & Timecode",
+  "description": "A developer tool that logs user interactions, API calls, and file operations, featuring a precise timecode and date display.",
+  "requestFramePermissions": []
+}
